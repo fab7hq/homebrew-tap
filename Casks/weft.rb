@@ -1,6 +1,6 @@
 cask "weft" do
   version "0.8.2"
-  sha256 "35de8627b9d1ab30b0aae3489b8162dc79d3569628b0d2da53ad5697a17c32c1"
+  sha256 "6c9f5099664e8a929affd001bee48d7e0f69d8fe125095f0c7a6a404fb4db581"
 
   url "https://github.com/fab7hq/weft/releases/download/v#{version}/fab7-v#{version}-aarch64-apple-darwin.tar.gz"
   name "Weft"
